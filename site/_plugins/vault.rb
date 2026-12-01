@@ -32,6 +32,31 @@ module Vault
     [site.config["vault_dir"] || "Vault", site.config["details_dir"] || "portfolio-details"].map { |d| File.expand_path(d, Dir.pwd) }
   end
 
+  # Removes Obsidian comments (%% ... %%), inline or multi-line.
+  # Fenced code blocks are left untouched.
+  def self.strip_comments(text)
+    out = +""; fence = false; open = false
+    text.each_line do |line|
+      if !open && line =~ /\A\s*(```|~~~)/
+        fence = !fence; out << line; next
+      end
+      if fence then out << line; next end
+      buf = line; res = +""
+      until buf.empty?
+        idx = buf.index("%%")
+        if open
+          if idx then buf = buf[(idx + 2)..]; open = false else buf = "" end
+        else
+          if idx then res << buf[0, idx]; buf = buf[(idx + 2)..]; open = true
+          else res << buf; buf = ""
+          end
+        end
+      end
+      out << res
+    end
+    out
+  end
+
   def self.parse(path)
     raw = File.read(path, encoding: "utf-8").sub(/\A\uFEFF/, "")
     if raw =~ /\A---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\z)(.*)\z/m
@@ -41,9 +66,9 @@ module Vault
       rescue StandardError
         {}
       end
-      [data.is_a?(Hash) ? data : {}, body]
+      [data.is_a?(Hash) ? data : {}, strip_comments(body)]
     else
-      [{}, raw]
+      [{}, strip_comments(raw)]
     end
   end
 
@@ -123,6 +148,15 @@ module Vault
     lines = src.lines; out = []; i = 0; fence = false
     while i < lines.length
       line = lines[i]
+      if !fence && line =~ /\A\s*(```|~~~)[ \t]*mermaid[ \t]*\r?\n?\z/i
+        i += 1; buf = +""
+        while i < lines.length && lines[i] !~ /\A\s*(```|~~~)/
+          buf << lines[i]; i += 1
+        end
+        i += 1
+        out << %(\n<div class="mermaid-src" data-src="#{CGI.escapeHTML(buf)}"></div>\n\n)
+        next
+      end
       if line =~ /\A\s*(```|~~~)/ then fence = !fence; out << line; i += 1; next end
       if fence then out << line; i += 1; next end
       if line =~ /\A\s*\$\$/

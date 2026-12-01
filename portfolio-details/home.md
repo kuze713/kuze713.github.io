@@ -2,29 +2,76 @@
 title: Home
 ---
 
-My name is ==kuze713==
+<style>
+.prose h2{display:inline-block;margin:2.6rem 0 1rem;padding:0 .3rem;font-size:1.5rem;line-height:1.3;background:linear-gradient(transparent 60%,var(--accent-soft) 60%)}
+.hello{text-align:center;padding:1rem 0 .5rem}
+.prose .hello img{display:block;width:150px;height:150px;margin:0 auto 1rem;padding:5px;object-fit:cover;border-radius:50%;background:var(--accent-soft);border:2px solid var(--accent)}
+.who{font-size:clamp(2.4rem,7vw,3.4rem);font-weight:700;line-height:1.15}
+.roles{margin-top:.2rem;color:var(--muted);font-size:.85rem;letter-spacing:.14em}
+.tag{max-width:520px;margin:.9rem auto 1rem;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:.8rem 0}
+.links a{display:inline-block;padding:.3rem 1.1rem;border:1.5px solid var(--accent);border-radius:999px;color:var(--accent);text-decoration:none;transition:background .15s,color .15s}
+.links a:hover{background:var(--accent);color:var(--bg)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin:.6rem 0}
+.stat{padding:1.1rem 1rem;text-align:center;background:var(--side);border:1px solid var(--line);border-radius:14px}
+.stat b{display:block;font-size:2.4rem;line-height:1.1;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.9rem;line-height:1.3}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0}
+.chips span{padding:.2rem .9rem;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.95rem}
+.prose ul.dir{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.9rem}
+.prose ul.dir li{position:relative;margin:0;padding:.9rem 1.1rem;background:var(--side);border:1px solid var(--line);border-radius:12px;transition:transform .15s,border-color .15s}
+.prose ul.dir li:hover{transform:translateY(-3px);border-color:var(--accent)}
+.prose ul.dir li a{font-weight:700;text-decoration:none;color:var(--text)}
+.prose ul.dir li a:after{content:"";position:absolute;inset:0}
+.prose ul.dir small{display:block;color:var(--muted);font-size:.9rem;line-height:1.35}
+.foot{margin:2.5rem 0 1rem;text-align:center;color:var(--muted)}
+.foot b{color:var(--accent);letter-spacing:.1em}
+@media (prefers-reduced-motion:reduce){.links a,.prose ul.dir li{transition:none}}
+</style>
 
-![[profile.png|right|200]]
-
-I am beginner at ==cyber security== or ==pentesting== and ethical hacking. Daily learning about it. Exploring <u>labs</u> and <u>linux</u> and more. I learn and share with you what I have learned, so keep in touch with me so that we can <u>learn together.</u>
-
-<div class="social">
-
-<!--Gihhub-->
-<a href="https://github.com/kuze713">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#212121" d="M23 9v6h-1v2h-1v2h-1v1h-1v1h-1v1h-2v1h-1v-5h-1v-1h1v-1h2v-1h1v-1h1V9h-1V6h-2v1h-1v1h-1V7h-4v1H9V7H8V6H6v3H5v5h1v1h1v1h2v2H7v-1H6v-1H4v1h1v2h1v1h3v3H8v-1H6v-1H5v-1H4v-1H3v-2H2v-2H1V9h1V7h1V5h1V4h1V3h2V2h2V1h6v1h2v1h2v1h1v1h1v2h1v2z"/></svg>
-    <span>Github</span>
-</a>
-
-<!--Email-->
-<a href="mailto:kuze713@tutamail.com">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 14 14"><path fill="#212121" fill-rule="evenodd" d="M11.821.098a1.62 1.62 0 0 1 2.077 2.076l-3.574 10.712a1.62 1.62 0 0 1-1.168 1.069a1.6 1.6 0 0 1-1.52-.434l-1.918-1.909l-2.014 1.042a.5.5 0 0 1-.73-.457l.083-3.184l7.045-5.117a.625.625 0 1 0-.735-1.012L2.203 8.088l-1.73-1.73a1.6 1.6 0 0 1-.437-1.447a1.62 1.62 0 0 1 1.068-1.238h.004z" clip-rule="evenodd"/></svg>
-    <span>Email</span>
-</a>
-
-<!--Portfolio-->
-<a href="https://kuze713.github.io">
-   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 20 20"><path fill="#212121" d="M9 12H1v6a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6h-8v2H9zm0-1H0V5c0-1.1.9-2 2-2h4V2a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1h4a2 2 0 0 1 2 2v6h-9V9H9zm3-8V2H8v1z"/></svg>
-    <span>Portfolio</span>
-</a>
+<div class="hello">
+<img src="portfolio/profile.png" alt="kuze713">
+<div class="who"><mark>kuze713</mark> 👾</div>
+<div class="roles">SECURITY ENTHUSIAST · CTF PLAYER · DEVELOPER</div>
+<p class="tag">Breaking things to understand them. Building and securing applications. Always learning, never settling.</p>
+<div class="links"><a href="https://github.com/kuze713">GitHub</a><a href="mailto:kuze713@tutamail.com">Email</a><a href="https://kuze713.github.io">Website</a></div>
 </div>
+
+I'm a **Computer Science and Engineering** student fascinated by ==cybersecurity==, <u>ethical hacking</u>, and software development. I explore systems, solve CTF challenges, and build applications, and this is where I document my journey and share what I learn.
+
+## At a glance
+
+<div class="stats">
+<div class="stat"><b>1277</b><span>picoCTF 2026<br>global rank</span></div>
+<div class="stat"><b>2400</b><span>picoCTF points<br>solved personally</span></div>
+<div class="stat"><b>121</b><span>Integrated Hackers<br>CTF rank</span></div>
+</div>
+
+## What I'm exploring
+
+<div class="chips"><span>🔐 Web Security</span><span>⚔️ Pentesting</span><span>🚩 CTF</span><span>🐧 Linux</span><span>🔬 Reverse Engineering</span><span>⚙️ Backend</span></div>
+
+## Featured project
+
+> [!example] Cracking Pincode over Netcat
+> Exploring a pincode challenge through a Netcat-based interface.
+>
+> [[Cracking Pincode over Netcat]]
+
+More projects, experiments, and technical write-ups will appear in [[Projects]] as my collection grows.
+
+## Browse the garden
+
+- 🌱 [[Welcome]]<br><small>How this garden works</small>
+- 👨‍💻 [[About]]<br><small>My background, journey, and goals</small>
+- 🎓 [[Computer Science]]<br><small>Course notes, study plans, and a web project</small>
+- 🛡️ [[Cyber Security]]<br><small>Linux tools and internet fundamentals</small>
+- ⚙️ [[Projects]]<br><small>My experiments and creations</small>
+- 🧭 [[Walk Through]]<br><small>Lab and wargame write-ups</small>
+{: .dir}
+
+## Let's connect
+
+I'm always happy to connect with fellow developers, cybersecurity enthusiasts, CTF players, and curious minds. Write to me at [kuze713@tutamail.com](mailto:kuze713@tutamail.com), or read [[About|more about me]].
+
+<p class="foot"><b>STAY CURIOUS. STAY ETHICAL. KEEP HACKING.</b><br><small>© 2026 kuze713 · Built with curiosity and caffeine.</small></p>

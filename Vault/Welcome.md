@@ -1,73 +1,26 @@
 ---
 title: Welcome
-description: How this garden works and which Markdown features are supported.
+description: How this digital garden is organized and how to find your way around.
 ---
 
-Everything inside the `Vault` folder is published automatically. Frontmatter is optional.
+> [!abstract] Welcome to my digital garden
+> A growing collection of notes, experiments, and walkthroughs. Notes are added and improved as I learn, so things will keep changing.
 
-## Wikilinks
+## What you'll find
 
-Link notes with double brackets: [[Getting Started]], with an alias: [[Basic Commands|Linux commands]], or to a heading: [[Getting Started#First steps]].
+- [[Computer Science]]: course contents, study plans, database system notes, and a web development project.
+- [[Cyber Security]]: Linux tools and commands (Bash, netcat and friends) and internet fundamentals.
+- [[Projects]]: hands-on experiments, such as [[Cracking Pincode over Netcat]].
+- [[Walk Through]]: write-ups for labs and wargames, starting with [[Bandit]].
 
-## Highlight and underline
+## Finding your way around
 
-This is ==highlighted text== and this is <u>underlined text</u>. A colored highlight looks like ==important=={yellow}.
+- **Sidebar:** browse every folder and note. The page you're reading is highlighted, and folders open automatically around it.
+- **Search:** type in the search box to look through note titles, folder names, and note contents.
+- **Table of contents:** on long notes, hover the small bars on the right edge to open it. Click the bars to keep it open, and click any heading to jump to it.
+- **Theme:** use the round button at the top right to switch between light and dark mode.
+- **Callouts:** boxes with an arrow in the title are foldable. Click the title to open or close them.
 
-## Callouts
+## About the notes
 
-%%This is an author comment. It is styled as a small editorial note on the website.%%
-
-> [!note] A note
-> Callouts work like in Obsidian, with **formatting** inside.
-
-> [!warning]
-> Warnings get a warm tint.
-
-## Code
-
-```python
-# Variables
-name = "Alice"
-age = 25
-print(f"Name: {name}, Age: {age}")
-```
-
-## Equations
-
-Inline math like $E = mc^2$ and display math:
-
-$$
-\int_0^1 x^2\,dx = \frac{1}{3}
-$$
-
-## Images
-
-Drop an image into the Vault and embed it with `![[image.png]]`, resize with `![[image.png|300]]`, or float it with `![[image.png|right|200]]`.
-
-## More callouts
-
-> [!tip] Tip
-> Use `> [!type]` for a callout. Types: note, abstract, info, todo, tip, success, question, warning, failure, danger, bug, example, quote.
-
-> [!success]
-> Green means success.
-
-> [!danger]- Foldable and collapsed
-> Click the title to open. Use `[!type]-` for collapsed and `[!type]+` for open-by-default.
-
-> [!question]+ Foldable and open
-> Click the title to close.
-
-## Task list
-
-- [x] Set up the site
-- [ ] Write the first note
-- [-] Cancelled item
-
-## Highlight colours
-
-==Default highlight==, <mark style="background: #FF5582A6;">red</mark>, <mark style="background: #BBFABBA6;">green</mark>, <mark style="background: #ADCCFFA6;">blue</mark>.
-
-## Pasted images
-
-Set Obsidian, Files and links, Default location for new attachments to `_attachment` (inside the Vault). Pasted images are published from there.
+These are my personal study notes, published as I write them. Some are polished and some are rough drafts. If you want to know more about me, visit the **About** page from the sidebar.

@@ -17,6 +17,26 @@
     try { localStorage.setItem("theme", n); } catch (e) {} paint();
   });
   paint();
+  
+    // Mermaid diagrams
+  var mm = [].slice.call(document.querySelectorAll(".mermaid-src"));
+  function drawMermaid() {
+    if (!window.mermaid) return;
+    mermaid.initialize({ startOnLoad: false, theme: current() === "dark" ? "dark" : "default", securityLevel: "strict" });
+    mm.forEach(function (el, i) {
+      var src = el.dataset.src;
+      mermaid.render("mmd" + i + "_" + Date.now(), src)
+        .then(function (r) { el.innerHTML = r.svg; el.classList.add("mermaid-done"); })
+        .catch(function () { el.textContent = src; el.classList.add("mermaid-error"); });
+    });
+  }
+  if (mm.length) {
+    var ms = document.createElement("script");
+    ms.src = "https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js";
+    ms.onload = drawMermaid;
+    document.head.appendChild(ms);
+    document.getElementById("theme-toggle").addEventListener("click", drawMermaid);
+  }
 
   // Delegated callout handling also supports nested callouts and keyboard users.
   function toggleCallout(title) {

@@ -5,6 +5,7 @@
 !/Gemfile
 !/Gemfile.lock
 !/README.md
+!/LICENSE
 !/.github/
 !/Vault/
 !/portfolio-details/
@@ -13,6 +14,8 @@
 Vault/.obsidian/
 Vault/.trash/
 Vault/_*/
+!Vault/_attachment/
+!Vault/_attachments/
 _site/
 .jekyll-cache/
 vendor/

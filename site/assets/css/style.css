@@ -29,7 +29,6 @@ a{color:var(--accent);text-underline-offset:3px}
 .prose:after{content:"";display:block;clear:both}
 .page-title{font-size:2.3rem;line-height:1.25;margin:0 0 .5rem}.lede{color:var(--muted);font-size:1.15rem;margin-top:0}
 h1,h2,h3,h4,h5{line-height:1.35;scroll-margin-top:1.2rem}h2{margin-top:2.2rem;font-size:1.6rem}h3{font-size:1.3rem}
-mark{background:var(--hl);color:inherit;padding:.05em .35em;border:1.5px dashed color-mix(in srgb,var(--text) 38%,transparent);border-radius:5px}
 u{text-decoration:underline;text-decoration-color:var(--ul);text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-skip-ink:none}
 .prose img{display:block;max-width:100%;height:auto;margin:1.3rem auto;padding:.9rem;background:var(--card);border-radius:6px}
 .prose img.img-right{float:right;margin:.3rem 0 1rem 1.6rem}.prose img.img-left{float:left;margin:.3rem 1.6rem 1rem 0}
@@ -98,12 +97,39 @@ opacity:0;pointer-events:none;transition:opacity .15s,transform .15s;font-size:.
 .callout[data-callout="example"]{--c:120,82,238;--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01'/%3E%3C/svg%3E")}
 .callout[data-callout="quote"]{--c:158,158,158;--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21zM15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3z'/%3E%3C/svg%3E")}
 
-/* Obsidian highlights: clear color swatches, no stray color-picker dots. */
-.prose mark{padding:.04em .22em;border-radius:.22em;color:inherit;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-mark.hltr-red{background:#FF5582A6}mark.hltr-orange{background:#FFB86CA6}mark.hltr-yellow{background:#FFF3A3A6}
-mark.hltr-green{background:#BBFABBA6}mark.hltr-cyan{background:#ABF7F7A6}mark.hltr-blue{background:#ADCCFFA6}
-mark.hltr-purple{background:#D2B3FFA6}mark.hltr-grey,mark.hltr-gray{background:#CACFD9A6}
-mark.hltr-custom{background:var(--highlight-color,#ffe69a)}
+/* Obsidian highlights */
+mark,
+.prose mark,
+mark[class^="hltr-"],
+mark[class*=" hltr-"] {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  background-image: none !important;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.prose mark {
+  padding: .04em .22em;
+  border-radius: .22em;
+  color: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+mark.hltr-red { background: #FF5582A6; }
+mark.hltr-orange { background: #FFB86CA6; }
+mark.hltr-yellow { background: #FFF3A3A6; }
+mark.hltr-green { background: #BBFABBA6; }
+mark.hltr-cyan { background: #ABF7F7A6; }
+mark.hltr-blue { background: #ADCCFFA6; }
+mark.hltr-purple { background: #D2B3FFA6; }
+mark.hltr-grey,
+mark.hltr-gray { background: #CACFD9A6; }
+mark.hltr-custom { background: var(--highlight-color, #ffe69a); }
+
 .obsidian-comment{display:inline-block;margin:.08em .12em;padding:.02em .48em;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:5px;background:var(--card);color:var(--muted);font:500 .78em/1.55 "Source Code Pro",monospace;vertical-align:.08em}
 .obsidian-comment:before{content:"✎ ";color:var(--accent)}
 /* Task lists */
@@ -126,3 +152,7 @@ mark.hltr-custom{background:var(--highlight-color,#ffe69a)}
 #search-results>a{min-width:0}
 #search-results>a strong,#search-results>a em,#search-results>a span{overflow-wrap:anywhere}
 #search-results>a span{line-height:1.45}
+
+.mermaid-src{margin:1.3rem 0;padding:1rem;background:var(--card);border-radius:6px;overflow-x:auto;text-align:center}
+.mermaid-src svg{max-width:100%;height:auto}
+.mermaid-error{white-space:pre;text-align:left;font-family:"Source Code Pro",monospace;font-size:.9rem}
