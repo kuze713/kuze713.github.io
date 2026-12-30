@@ -750,6 +750,8 @@ nmap [Scan Type(s)] [Options] {target specification}
 | Service and Version detection | Nmap can identify services running on open ports. It can help identify software versions running on a target system. ==This is useful for finding outdated software that might contain known vulnerabilities.== | `nmap -sV 192.168.1.1`       |
 | Operating system detection    | Nmap can attempt to identify whether a device is running                                                                                                                                                        | `nmap -O 192.168.1.1`        |
 
+Practise: [THM](https://tryhackme.com/room/nmap-aoc2026-qd4d569xun) 
+
 # OpenSSL S_Client
 
 ![pic|right|200](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.pQ0mhKmvDcMZrZ-tdAEWBQHaEK%3Fr%3D0%26pid%3DApi&f=1&ipt=b737503f0cf4b0cb159485f74fb270dc9da94b15e834d940ed8f1c3b4ae8e012&ipo=images)

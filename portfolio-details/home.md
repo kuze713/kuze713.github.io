@@ -30,11 +30,11 @@ title: Home
 </style>
 
 <div class="hello">
-<img src="portfolio/profile.png" alt="kuze713">
+<img src="portfolio/kuze713-profile.jpeg" alt="kuze713">
 <div class="who"><mark>kuze713</mark> 👾</div>
 <div class="roles">SECURITY ENTHUSIAST · CTF PLAYER · DEVELOPER</div>
 <p class="tag">Breaking things to understand them. Building and securing applications. Always learning, never settling.</p>
-<div class="links"><a href="https://github.com/kuze713">GitHub</a><a href="mailto:kuze713@tutamail.com">Email</a><a href="https://kuze713.github.io">Website</a></div>
+<div class="links"><a href="https://github.com/kuze713">GitHub</a><a href="mailto:kuze713m@gmail.com">Email</a><a href="https://kuze713.github.io">Website</a></div>
 </div>
 
 I'm a **Computer Science and Engineering** student fascinated by ==cybersecurity==, <u>ethical hacking</u>, and software development. I explore systems, solve CTF challenges, and build applications, and this is where I document my journey and share what I learn.
@@ -72,6 +72,6 @@ More projects, experiments, and technical write-ups will appear in [[Projects]] 
 
 ## Let's connect
 
-I'm always happy to connect with fellow developers, cybersecurity enthusiasts, CTF players, and curious minds. Write to me at [kuze713@tutamail.com](mailto:kuze713@tutamail.com), or read [[About|more about me]].
+I'm always happy to connect with fellow developers, cybersecurity enthusiasts, CTF players, and curious minds. Write to me at [kuze713m@gmail.com](mailto:kuze713m@gmail.com), or read [[About|more about me]].
 
 <p class="foot"><b>STAY CURIOUS. STAY ETHICAL. KEEP HACKING.</b><br><small>© 2026 kuze713 · Built with curiosity and caffeine.</small></p>

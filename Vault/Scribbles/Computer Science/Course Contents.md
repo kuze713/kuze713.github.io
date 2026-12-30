@@ -11,7 +11,7 @@ Credit Hour: 3.00
 Link: [Playlist](https://www.youtube.com/playlist?list=PLgrAmbRAezuhRWTyOKPxvoiyNQfPo6Iv3) 
 
 ## Course Contents
-### [[Concepts of Database Systems]]
+### [[Database Systems]]
 Files and Databases, Database Management Systems; Transaction management, Structure of a DBMS, Applications
 
 ### Entity-Relationship Concepts
